@@ -3,73 +3,313 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <meta name="theme-color" content="#172b45" />
-  <meta name="description" content="Career portfolio of Nur Atiqah Mahirah binti Mahasan, Public Management undergraduate at Universiti Utara Malaysia." />
-  <title>Nur Atiqah Mahirah | Career Portfolio</title>
-  <link rel="preconnect" href="https://fonts.googleapis.com">
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@500;600;700;800&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="style.css" />
+  <meta name="description" content="The professional portfolio of Nur Atiqah Mahirah binti Mahasan, a Bachelor of Public Management with Honours student at Universiti Utara Malaysia." />
+  <title>Nur Atiqah Mahirah binti Mahasan | Professional Portfolio</title>
+  <style>
+    :root{--navy:#172B45;--navy2:#203B5B;--gold:#C9A24D;--ivory:#F7F3EA;--paper:#fffdf8;--ink:#263445;--muted:#687586;--line:#e8e1d4;--shadow:0 18px 50px rgba(23,43,69,.10)}
+    *{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:var(--ivory);color:var(--ink);font-family:Inter,ui-sans-serif,system-ui,-apple-system,"Segoe UI",sans-serif;line-height:1.65}a{color:inherit;text-decoration:none}img{display:block;max-width:100%}.container{width:min(1120px,calc(100% - 40px));margin:auto}.eyebrow{color:var(--gold);font-size:.76rem;letter-spacing:.18em;text-transform:uppercase;font-weight:800}.section{padding:88px 0}.section-head{max-width:690px;margin-bottom:34px}.section-head h2{font-family:Georgia,serif;color:var(--navy);font-size:clamp(2rem,4vw,3rem);line-height:1.12;margin:8px 0 12px}.section-head p{color:var(--muted);margin:0}.nav{position:sticky;top:0;z-index:20;background:rgba(247,243,234,.94);backdrop-filter:blur(14px);border-bottom:1px solid rgba(23,43,69,.08)}.nav-inner{min-height:72px;display:flex;align-items:center;justify-content:space-between;gap:24px}.brand{font-family:Georgia,serif;color:var(--navy);font-weight:700;font-size:1.1rem;letter-spacing:.02em}.brand span{color:var(--gold)}.nav-links{display:flex;gap:22px;align-items:center;font-size:.84rem;color:#475568}.nav-links a:hover{color:var(--gold)}.menu-btn{display:none;background:none;border:1px solid var(--line);padding:8px 12px;border-radius:8px;color:var(--navy)}
+    .hero{background:linear-gradient(120deg,var(--navy) 0%,#203b5a 70%,#294765 100%);color:white;padding:76px 0 82px;overflow:hidden;position:relative}.hero:after{content:"";position:absolute;width:440px;height:440px;border:1px solid rgba(201,162,77,.25);border-radius:50%;right:-130px;top:-170px;box-shadow:0 0 0 42px rgba(201,162,77,.035),0 0 0 90px rgba(201,162,77,.025)}.hero-grid{display:grid;grid-template-columns:1.15fr .85fr;align-items:center;gap:60px;position:relative;z-index:1}.hero h1{font:500 clamp(2.7rem,6vw,5.2rem)/1.03 Georgia,serif;margin:15px 0 20px;letter-spacing:-.035em}.hero h1 em{font-style:normal;color:#e4c77f}.hero-copy{max-width:620px;color:#dce4ec;font-size:1.04rem}.hero-kicker{color:#e4c77f;letter-spacing:.17em;text-transform:uppercase;font-size:.75rem;font-weight:800}.hero-actions{display:flex;gap:12px;flex-wrap:wrap;margin-top:28px}.btn{display:inline-flex;align-items:center;justify-content:center;padding:12px 19px;border-radius:4px;font-size:.88rem;font-weight:750;border:1px solid transparent;cursor:pointer}.btn-gold{background:var(--gold);color:#17283e}.btn-outline{border-color:rgba(255,255,255,.45);color:white}.hero-photo-wrap{justify-self:center;position:relative;width:min(340px,100%)}.hero-photo{width:100%;aspect-ratio:4/5;object-fit:cover;object-position:center 25%;border:8px solid rgba(255,255,255,.13);box-shadow:0 24px 60px rgba(0,0,0,.25);border-radius:180px 180px 8px 8px}.photo-caption{position:absolute;bottom:18px;left:-28px;background:var(--paper);color:var(--navy);padding:13px 18px;box-shadow:var(--shadow);font-size:.78rem;font-weight:750;letter-spacing:.04em}
+    .intro-strip{background:var(--paper);border-bottom:1px solid var(--line)}.strip-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:20px;padding:24px 0}.strip-item{padding:4px 20px;border-left:2px solid var(--gold)}.strip-item strong{display:block;color:var(--navy);font:1.25rem Georgia,serif}.strip-item span{font-size:.8rem;color:var(--muted)}
+    .about-grid{display:grid;grid-template-columns:.85fr 1.15fr;gap:56px;align-items:center}.about-image{position:relative}.about-image img{width:100%;height:490px;object-fit:cover;object-position:center 22%;border-radius:4px;box-shadow:var(--shadow)}.about-image:before{content:"";position:absolute;inset:18px -18px -18px 18px;border:1px solid var(--gold);z-index:-1}.about-copy h2{font:500 clamp(2rem,4vw,3rem)/1.1 Georgia,serif;color:var(--navy);margin:9px 0 18px}.about-copy p{color:#596778}.detail-grid{display:grid;grid-template-columns:1fr 1fr;gap:14px;margin-top:24px}.detail{padding:13px 15px;background:rgba(255,255,255,.62);border:1px solid var(--line)}.detail small{display:block;text-transform:uppercase;letter-spacing:.1em;color:var(--muted);font-size:.66rem;font-weight:800}.detail strong{color:var(--navy);font-size:.92rem}
+    .education{background:var(--paper)}.education-card{display:grid;grid-template-columns:1fr auto;gap:20px;align-items:center;padding:27px 30px;border:1px solid var(--line);border-left:4px solid var(--gold);background:white;box-shadow:var(--shadow)}.education-card h3{margin:0;color:var(--navy);font:1.45rem Georgia,serif}.education-card p{margin:5px 0 0;color:var(--muted)}.cgpa{text-align:right}.cgpa strong{font:2rem Georgia,serif;color:var(--navy);display:block}.cgpa span{font-size:.7rem;color:var(--muted);text-transform:uppercase;letter-spacing:.1em}
+    .ria-grid{display:grid;grid-template-columns:.8fr 1.2fr;gap:36px;align-items:stretch}.ria-feature{background:var(--navy);color:white;padding:34px;border-radius:4px}.ria-feature .letters{font:3.8rem Georgia,serif;color:#e4c77f;letter-spacing:.12em;margin:10px 0}.ria-feature p{color:#d6e0e9}.ria-list{display:grid;gap:13px}.ria-row{display:grid;grid-template-columns:52px 1fr;gap:16px;align-items:center;padding:17px;background:var(--paper);border:1px solid var(--line)}.ria-letter{width:48px;height:48px;border-radius:50%;background:#efe4c9;color:var(--navy);display:grid;place-items:center;font:1.5rem Georgia,serif}.ria-row h3{margin:0;color:var(--navy);font-size:1rem}.ria-row p{margin:3px 0 0;color:var(--muted);font-size:.86rem}
+    .skills{background:var(--paper)}.skills-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:16px}.skill-card{background:white;border:1px solid var(--line);padding:23px}.skill-card h3{font:1.25rem Georgia,serif;color:var(--navy);margin:0 0 13px}.tags{display:flex;flex-wrap:wrap;gap:8px}.tag{padding:6px 10px;background:var(--ivory);border:1px solid var(--line);font-size:.77rem;color:#465569;border-radius:2px}
+    .journey-grid{display:grid;grid-template-columns:repeat(2,1fr);gap:22px}.journey-card{background:var(--paper);border:1px solid var(--line);overflow:hidden;box-shadow:0 8px 28px rgba(23,43,69,.06)}.journey-card img{width:100%;height:260px;object-fit:cover;cursor:zoom-in;transition:transform .4s}.journey-card:hover img{transform:scale(1.025)}.journey-body{padding:22px 24px}.journey-body .category{font-size:.69rem;text-transform:uppercase;letter-spacing:.14em;color:#a47c2f;font-weight:800}.journey-body h3{font:1.35rem Georgia,serif;color:var(--navy);margin:5px 0 8px}.journey-body p{margin:0;color:var(--muted);font-size:.9rem}.journey-body .skill-note{margin-top:12px;color:var(--navy);font-size:.78rem;font-weight:750}
+    .volunteer{background:var(--navy);color:white}.volunteer .section-head h2{color:white}.volunteer .section-head p{color:#d2dce6}.volunteer-card{display:grid;grid-template-columns:180px 1fr;gap:26px;align-items:center;border:1px solid rgba(255,255,255,.18);padding:27px;background:rgba(255,255,255,.05)}.volunteer-mark{width:150px;height:150px;border:1px solid var(--gold);display:grid;place-items:center;color:#e4c77f;font:2.3rem Georgia,serif}.volunteer-card h3{font:1.5rem Georgia,serif;margin:0 0 8px}.volunteer-card p{color:#d5dfe8;margin:0}.volunteer-card .role{color:#e4c77f;font-weight:750;font-size:.8rem;letter-spacing:.08em;text-transform:uppercase;margin-bottom:8px}
+    .career-plan{background:var(--paper)}.plan-grid{display:grid;grid-template-columns:1fr 1fr;gap:20px}.plan-card{border:1px solid var(--line);padding:25px;background:white}.plan-card h3{font:1.3rem Georgia,serif;color:var(--navy);margin:0 0 10px}.plan-card p,.plan-card li{color:var(--muted);font-size:.9rem}.plan-card ul{padding-left:18px;margin-bottom:0}
+    .resume-section{background:#eee8dc}.resume-paper{max-width:850px;margin:auto;background:white;padding:48px 54px;box-shadow:var(--shadow);color:#263445}.resume-top{display:grid;grid-template-columns:1fr 128px;gap:28px;align-items:start;border-bottom:2px solid var(--navy);padding-bottom:22px}.resume-top h2{font:2rem Georgia,serif;color:var(--navy);margin:0}.resume-top .resume-title{color:#98732e;font-weight:800;text-transform:uppercase;letter-spacing:.1em;font-size:.72rem}.resume-photo{width:128px;height:160px;object-fit:cover;object-position:center 22%;border:4px solid var(--ivory)}.resume-contact{font-size:.78rem;color:var(--muted);margin-top:8px}.resume-block{margin-top:22px}.resume-block h3{font-size:.78rem;letter-spacing:.13em;text-transform:uppercase;color:var(--navy);border-bottom:1px solid var(--line);padding-bottom:6px;margin:0 0 9px}.resume-block p,.resume-block li{font-size:.84rem;color:#526071;margin:4px 0}.resume-block ul{padding-left:18px;margin:5px 0}.resume-actions{text-align:center;margin-top:22px}.resume-actions button{border:0}
+    .cv-section{background:var(--ivory)}.cv-grid{display:grid;grid-template-columns:1fr 1fr;gap:18px}.cv-card{background:var(--paper);padding:24px;border:1px solid var(--line)}.cv-card h3{font:1.3rem Georgia,serif;color:var(--navy);margin:0 0 12px}.cv-card p,.cv-card li{font-size:.88rem;color:var(--muted)}.cv-card ul{padding-left:18px;margin:0}
+    .contact{background:var(--navy);color:white;padding:64px 0}.contact h2{font:2.5rem Georgia,serif;margin:6px 0 12px}.contact p{color:#d5dfe8;max-width:650px}.contact-note{color:#e4c77f;font-size:.82rem}.footer{background:#102136;color:#b9c5d0;padding:18px 0;font-size:.76rem}.footer-inner{display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap}
+    .lightbox{display:none;position:fixed;inset:0;background:rgba(8,17,28,.92);z-index:99;align-items:center;justify-content:center;padding:24px}.lightbox.open{display:flex}.lightbox img{max-width:min(100%,1000px);max-height:88vh;object-fit:contain;box-shadow:0 20px 70px #000}.lightbox button{position:absolute;top:20px;right:24px;background:white;border:0;border-radius:50%;width:42px;height:42px;font-size:1.4rem;cursor:pointer}
+    @media(max-width:800px){.nav-links{display:none;position:absolute;top:72px;left:0;right:0;background:var(--ivory);padding:18px 22px 24px;flex-direction:column;align-items:flex-start;border-bottom:1px solid var(--line)}.nav-links.show{display:flex}.menu-btn{display:block}.hero-grid,.about-grid,.ria-grid{grid-template-columns:1fr}.hero-grid{gap:42px}.hero-photo-wrap{width:min(290px,80%)}.about-image{max-width:390px}.about-image img{height:420px}.skills-grid{grid-template-columns:1fr 1fr}.strip-grid{grid-template-columns:1fr;gap:14px}.journey-grid,.plan-grid,.cv-grid{grid-template-columns:1fr}.volunteer-card{grid-template-columns:1fr}.volunteer-mark{width:100px;height:100px}.section{padding:68px 0}}
+    @media(max-width:520px){.container{width:min(100% - 30px,1120px)}.hero{padding:55px 0 64px}.hero h1{font-size:2.75rem}.skills-grid{grid-template-columns:1fr}.detail-grid{grid-template-columns:1fr}.education-card{grid-template-columns:1fr}.cgpa{text-align:left}.resume-paper{padding:28px 22px}.resume-top{grid-template-columns:1fr 94px;gap:14px}.resume-photo{width:94px;height:120px}.resume-top h2{font-size:1.5rem}.journey-card img{height:220px}}
+    @media print{body{background:white}.nav,.hero,.intro-strip,.section:not(.resume-section),.contact,.footer,.resume-actions{display:none!important}.resume-section{padding:0;background:white}.resume-paper{box-shadow:none;max-width:none;padding:0}.resume-photo{print-color-adjust:exact;-webkit-print-color-adjust:exact}}
+
+    /* Mahirah's refreshed visual identity */
+    :root{
+      --navy:#102B52;
+      --navy2:#174B78;
+      --gold:#E7B94F;
+      --ivory:#FFF8EE;
+      --paper:#FFFEFB;
+      --ink:#20334B;
+      --muted:#65758A;
+      --line:#E9DCC8;
+      --burgundy:#86164B;
+      --shadow:0 20px 55px rgba(16,43,82,.14)
+    }
+    body{background:var(--ivory)}
+    .nav{background:rgba(255,248,238,.96);border-bottom:1px solid rgba(134,22,75,.13)}
+    .brand{font-size:1.22rem;letter-spacing:.06em}
+    .brand span{color:var(--gold)}
+    .nav-links a{font-weight:650}
+    .nav-links a:hover{color:var(--burgundy)}
+    .hero{
+      background:
+        radial-gradient(circle at 8% 18%,rgba(134,22,75,.92),transparent 34%),
+        linear-gradient(112deg,#761541 0%,#173B69 47%,#075B82 100%);
+      padding:88px 0 92px;
+      isolation:isolate
+    }
+    .hero:before{
+      content:"";
+      position:absolute;
+      z-index:-1;
+      top:0;right:0;bottom:0;
+      width:52%;
+      background:
+        linear-gradient(90deg,rgba(16,43,82,.82),rgba(16,43,82,.22)),
+        linear-gradient(0deg,rgba(16,43,82,.35),rgba(16,43,82,.35)),
+        url("uum-campus.webp") center/cover no-repeat;
+      opacity:.72;
+      clip-path:polygon(18% 0,100% 0,100% 100%,0 100%)
+    }
+    .hero:after{
+      width:520px;height:520px;
+      border-color:rgba(231,185,79,.55);
+      right:-180px;top:-220px;
+      box-shadow:0 0 0 34px rgba(231,185,79,.08),0 0 0 78px rgba(255,255,255,.035)
+    }
+    .hero h1{letter-spacing:-.045em;text-shadow:0 4px 22px rgba(0,0,0,.12)}
+    .hero h1 em{color:#F4D47E}
+    .hero-kicker{color:#F4D47E}
+    .hero-copy{color:#F0F4FA;max-width:590px}
+    .btn{border-radius:8px;transition:transform .2s,box-shadow .2s}
+    .btn:hover{transform:translateY(-2px);box-shadow:0 9px 24px rgba(0,0,0,.18)}
+    .btn-gold{background:linear-gradient(135deg,#F5D477,#DDAA37);color:#172B45}
+    .btn-outline{border-color:rgba(255,255,255,.72);background:rgba(255,255,255,.06)}
+    .hero-photo-wrap{width:min(350px,100%);padding:10px}
+    .hero-photo{
+      border:7px solid #F2D078;
+      box-shadow:0 25px 65px rgba(0,0,0,.34);
+      border-radius:190px 190px 18px 18px;
+      background:#fff
+    }
+    .photo-caption{
+      bottom:16px;left:-34px;
+      background:linear-gradient(100deg,#FFF9ED,#F4D47E);
+      border:1px solid rgba(134,22,75,.16);
+      border-radius:5px;
+      color:#142D50;
+      box-shadow:0 12px 30px rgba(0,0,0,.18)
+    }
+    .intro-strip{background:linear-gradient(100deg,#FFFDF8,#FFF2D8);border-bottom:1px solid #E9DCC8}
+    .strip-item{border-left:3px solid var(--burgundy)}
+    .strip-item strong{color:var(--navy)}
+    .section-head h2,.about-copy h2{color:var(--navy)}
+    .eyebrow{color:var(--burgundy)}
+    .education{background:#FFFEFB}
+    .education-card{border-left-color:var(--burgundy);border-radius:10px}
+    .cgpa strong{color:var(--burgundy)}
+    .ria-feature{background:linear-gradient(145deg,#761541,#123B68);border:1px solid rgba(231,185,79,.55);box-shadow:var(--shadow)}
+    .ria-feature .letters{color:#F4D47E}
+    .ria-letter{background:linear-gradient(145deg,#F8E7B7,#EBCB78);color:#6E1740}
+    .ria-row,.skill-card,.journey-card,.plan-card,.cv-card,.detail{border-radius:10px}
+    .ria-row{box-shadow:0 8px 22px rgba(16,43,82,.05)}
+    .skill-card{border-top:4px solid var(--burgundy);box-shadow:0 9px 25px rgba(16,43,82,.06)}
+    .tag{background:#FFF1D4;border-color:#EED8A7;color:#243B5C;border-radius:20px}
+    .journey-card{border:1px solid #E6D7C2;box-shadow:0 12px 32px rgba(16,43,82,.09)}
+    .journey-card img{object-position:center}
+    .journey-body .category{color:var(--burgundy)}
+    .volunteer{background:linear-gradient(120deg,#761541,#102B52 75%)}
+    .volunteer-mark{border-radius:18px;background:rgba(255,255,255,.06);color:#F4D47E}
+    .plan-card{border-top:4px solid var(--gold);box-shadow:0 8px 22px rgba(16,43,82,.05)}
+    .resume-section{background:linear-gradient(135deg,#F9EBD7,#E7EEF6)}
+    .resume-paper{
+      max-width:900px;
+      padding:0 34px 34px;
+      border-radius:16px;
+      border:1px solid #E8D8BD;
+      border-top:9px solid var(--burgundy);
+      background:
+        radial-gradient(circle at 100% 0,rgba(231,185,79,.13),transparent 25%),
+        #fffefa;
+      display:grid;
+      grid-template-columns:1fr 1fr;
+      gap:15px;
+      overflow:hidden
+    }
+    .resume-top{
+      grid-column:1/-1;
+      margin:0 -34px 4px;
+      padding:32px 34px 26px;
+      border:0;
+      background:linear-gradient(112deg,#761541 0%,#173B69 72%,#075B82 100%);
+      color:#fff;
+      align-items:center
+    }
+    .resume-top h2{color:#fff;font-size:2.15rem}
+    .resume-top .resume-title{color:#F4D47E}
+    .resume-top p{color:#F4D47E!important}
+    .resume-contact{color:#E6EDF5}
+    .resume-photo{
+      width:132px;height:164px;
+      border:4px solid #F4D47E;
+      border-radius:8px 8px 38px 8px;
+      box-shadow:0 12px 28px rgba(0,0,0,.22)
+    }
+    .resume-block{
+      margin:0;
+      padding:17px 18px;
+      background:#FFF8EA;
+      border:1px solid #EEDFC5;
+      border-left:4px solid var(--gold);
+      border-radius:9px
+    }
+    .resume-block h3{
+      color:var(--burgundy);
+      border-bottom:1px solid #E8D8BD;
+      font-size:.76rem;
+      letter-spacing:.12em
+    }
+    .resume-block p,.resume-block li{color:#4E6075;line-height:1.55}
+    .resume-block:nth-of-type(2),.resume-block:last-of-type{grid-column:1/-1}
+    .resume-actions .btn{padding:13px 22px}
+    .cv-card{border-top:4px solid var(--burgundy);box-shadow:0 8px 24px rgba(16,43,82,.05)}
+    .contact{background:linear-gradient(115deg,#761541,#102B52 75%)}
+    .footer{background:#0B1D36}
+    @media(max-width:800px){
+      .hero:before{width:100%;opacity:.22;clip-path:none}
+      .hero-grid{gap:36px}
+      .hero-photo-wrap{width:min(300px,82%)}
+      .photo-caption{left:-12px}
+      .resume-paper{grid-template-columns:1fr;padding:0 22px 24px}
+      .resume-top{margin:0 -22px 3px;padding:25px 22px}
+      .resume-block:nth-of-type(2),.resume-block:last-of-type{grid-column:auto}
+    }
+    @media(max-width:520px){
+      .hero{padding:58px 0 66px}
+      .hero-photo-wrap{width:min(270px,82%)}
+      .resume-top{grid-template-columns:1fr 94px;gap:12px}
+      .resume-top h2{font-size:1.42rem}
+      .resume-photo{width:94px;height:120px}
+    }
+    @media print{
+      .resume-paper{display:block;border:0;border-top:7px solid var(--burgundy);border-radius:0;padding:0;background:white}
+      .resume-top{margin:0 0 14px;padding:20px;background:#173B69!important}
+      .resume-block{margin:12px 0;break-inside:avoid;background:#fff8ea!important}
+    }
+
+  </style>
 </head>
 <body>
-  <header class="site-header">
-    <a class="brand" href="#home" aria-label="Mahirah home">MAHIRAH<span>.</span></a>
-    <button class="menu-toggle" aria-label="Open navigation" aria-expanded="false"><span></span><span></span><span></span></button>
-    <nav class="main-nav" aria-label="Main navigation">
-      <a class="active" href="#home">Home</a><a href="#about">About</a><a href="#education">Education</a><a href="#riasec">RIASEC</a><a href="#skills">Skills</a><a href="#experience">Experiences</a><a href="#resume">Resume</a><a href="#cv">Academic CV</a>
-    </nav>
-  </header>
+  <nav class="nav"><div class="container nav-inner">
+    <a class="brand" href="#home">MAHIRAH<span>.</span></a>
+    <button class="menu-btn" id="menuBtn" aria-label="Open navigation">Menu</button>
+    <div class="nav-links" id="navLinks">
+      <a href="#about">About</a><a href="#education">Education</a><a href="#riasec">RIASEC</a><a href="#skills">Skills</a><a href="#journey">Experiences</a><a href="#resume">Resume</a><a href="#cv">Academic CV</a>
+    </div>
+  </div></nav>
 
   <main>
-    <section class="hero" id="home">
-      <div class="hero-photo"></div><div class="hero-shade"></div><div class="gold-swoosh swoosh-one"></div><div class="gold-swoosh swoosh-two"></div>
-      <div class="hero-inner">
-        <div class="hero-copy">
-          <p class="eyebrow">PURPOSE <i>•</i> LEADERSHIP <i>•</i> SERVICE</p>
-          <h1>Nur Atiqah<br><em>Mahirah</em></h1>
-          <p class="hero-role">Public Management Undergraduate</p>
-          <p class="hero-intro">Driven by purpose, inspired by people and committed to meaningful contributions through effective administration, leadership and public service.</p>
-          <div class="hero-actions"><a class="btn btn-gold" href="#about">Explore My Portfolio <span>↗</span></a><a class="btn btn-outline" href="#resume">View My Resume <span>↓</span></a></div>
-        </div>
-        <div class="hero-profile"><div class="portrait-frame"><img src="assets/maroon-portrait.webp" alt="Professional portrait of Mahirah wearing a maroon blazer"></div><div class="portrait-label">PUBLIC MANAGEMENT <b>·</b> UUM</div></div>
+    <section class="hero" id="home"><div class="container hero-grid">
+      <div>
+        <div class="hero-kicker">Personal & Professional Portfolio</div>
+        <h1>Nur Atiqah<br><em>Mahirah</em></h1>
+        <p class="hero-copy">A Public Management undergraduate with an interest in public administration, leadership, community engagement and organisational development. I aspire to contribute to effective public service and meaningful outcomes for society.</p>
+        <div class="hero-actions"><a class="btn btn-gold" href="#about">Explore My Portfolio</a><a class="btn btn-outline" href="#resume">View My Resume</a></div>
       </div>
-      <div class="hero-bottom"><div><span class="mini-icon">⌂</span><strong>Public Management</strong><small>Area of academic study</small></div><div><span class="mini-icon">♧</span><strong>Leadership &amp; Service</strong><small>Core areas of interest</small></div><div><span class="mini-icon">✧</span><strong>3.60</strong><small>Current CGPA</small></div></div>
-    </section>
+      <div class="hero-photo-wrap"><img class="hero-photo" src="maroon-portrait.webp" alt="Professional portrait of Nur Atiqah Mahirah binti Mahasan"><div class="photo-caption">PUBLIC MANAGEMENT · UUM</div></div>
+    </div></section>
 
-    <section class="section about-section" id="about">
-      <div class="section-heading"><p class="eyebrow dark">01 / PROFILE</p><h2>Purposeful in learning.<br><em>Committed to service.</em></h2></div>
-      <div class="about-grid"><div class="about-image-wrap"><img src="assets/maroon-portrait.webp" alt="Mahirah in a professional maroon blazer"><span class="image-note">A future public management professional</span></div><div class="about-content"><p class="kicker">GET TO KNOW ME</p><h3>Nur Atiqah Mahirah binti Mahasan</h3><p class="lead">I am a Public Management undergraduate at Universiti Utara Malaysia with a strong interest in public administration, organisational management and leadership.</p><p>I value responsibility, collaboration and continuous development. Through university programmes, volunteering and leadership involvement, I aim to strengthen my ability to coordinate people and activities, solve problems and contribute positively to the community.</p><div class="info-pills"><span>Leadership</span><span>Organisation</span><span>Community Service</span><span>Public Administration</span></div></div></div>
-      <div class="three-cards"><article class="soft-card"><span class="card-number">01</span><h3>Interests</h3><ul><li>Organising programmes</li><li>Coordinating tasks</li><li>Analysing issues</li><li>Preparing schedules</li></ul></article><article class="soft-card"><span class="card-number">02</span><h3>Strengths</h3><ul><li>Organising and planning</li><li>Responsibility and commitment</li><li>Leadership and coordination</li><li>Problem-solving</li><li>Adaptability</li></ul></article><article class="soft-card"><span class="card-number">03</span><h3>Values</h3><ul><li>Professional growth</li><li>Contribution to society</li><li>Job stability</li><li>Meaningful professional connections</li></ul></article></div>
-    </section>
+    <div class="intro-strip"><div class="container strip-grid">
+      <div class="strip-item"><strong>Public Management</strong><span>Area of academic study</span></div>
+      <div class="strip-item"><strong>Leadership & Service</strong><span>Core areas of interest</span></div>
+      <div class="strip-item"><strong>3.79</strong><span>Current CGPA</span></div>
+    </div></div>
 
-    <section class="section education-section" id="education"><div class="section-heading"><p class="eyebrow dark">02 / ACADEMIC BACKGROUND</p><h2>Education &amp; <em>development.</em></h2></div><div class="education-card"><div class="education-mark">UUM</div><div class="education-copy"><p class="kicker">UNIVERSITI UTARA MALAYSIA</p><h3>Bachelor of Public Management with Honours</h3><p>School of Government · Universiti Utara Malaysia</p><span class="education-tag">Undergraduate</span></div><div class="cgpa-block"><strong>3.60</strong><span>Current CGPA</span></div></div><div class="gpa-wrap"><div><p class="kicker">ACADEMIC PERFORMANCE</p><h3>Semester GPA</h3><p class="muted">Semester results as provided in the academic record.</p></div><div class="gpa-grid"><div><b>3.57</b><span>Semester 1</span></div><div><b>3.47</b><span>Semester 2</span></div><div><b>3.79</b><span>Semester 3</span></div><div><b>3.54</b><span>Semester 4</span></div></div></div></section>
+    <section class="section" id="about"><div class="container about-grid">
+      <div class="about-image"><img src="maroon-portrait.webp" alt="Mahirah in professional attire"></div>
+      <div class="about-copy"><div class="eyebrow">01 / About Me</div><h2>Building a purposeful career in public service.</h2>
+        <p>I am Nur Atiqah Mahirah binti Mahasan, a Bachelor of Public Management with Honours student at Universiti Utara Malaysia. My academic interests include public administration, human resource management, policy analysis and organisational leadership.</p>
+        <p>I value continuous learning, accountability, teamwork and professional growth. Through university activities, programme involvement and community engagement, I aim to strengthen the skills and perspective needed to contribute to the public sector.</p>
+        <div class="detail-grid">
+          <div class="detail"><small>University</small><strong>Universiti Utara Malaysia</strong></div>
+          <div class="detail"><small>Programme</small><strong>Bachelor of Public Management with Honours</strong></div>
+          <div class="detail"><small>Career Interest</small><strong>Administrative Officer</strong></div>
+          <div class="detail"><small>Professional Direction</small><strong>Public Sector</strong></div>
+        </div>
+      </div>
+    </div></section>
 
-    <section class="section riasec-section" id="riasec"><div class="section-heading"><p class="eyebrow">03 / SELF-ASSESSMENT</p><h2>Understanding my<br><em>career interests.</em></h2><p class="section-sub">Holland’s RIASEC Theory provides a framework for understanding career interests through six personality dimensions.</p></div><div class="riasec-layout"><div class="riasec-chart"><div class="chart-title"><span>RIASEC ASSESSMENT</span><b>Score / 25</b></div><div class="bar-list"><div class="bar-row"><label>Realistic <b>R</b></label><div class="track"><i style="width:88%"></i></div><strong>22</strong></div><div class="bar-row"><label>Investigative <b>I</b></label><div class="track"><i style="width:84%"></i></div><strong>21</strong></div><div class="bar-row"><label>Artistic <b>A</b></label><div class="track"><i style="width:88%"></i></div><strong>22</strong></div><div class="bar-row"><label>Social <b>S</b></label><div class="track"><i style="width:76%"></i></div><strong>19</strong></div><div class="bar-row standout"><label>Enterprising <b>E</b></label><div class="track"><i style="width:96%"></i></div><strong>24</strong></div><div class="bar-row standout"><label>Conventional <b>C</b></label><div class="track"><i style="width:96%"></i></div><strong>24</strong></div></div><div class="top-code">TOP DIMENSIONS <strong>E = C</strong><span>24 / 25 each</span></div></div><div class="riasec-explain"><article><span class="letter">E</span><div><h3>Enterprising</h3><p>Interest in leadership, decision-making, coordinating activities and taking initiative.</p></div></article><article><span class="letter">C</span><div><h3>Conventional</h3><p>Preference for organisation, planning, structured procedures and administrative responsibilities.</p></div></article><h3 class="subhead">How the theory informs my career choice</h3><p>My strongest dimensions, Enterprising and Conventional, align with my interest in administrative management and public-sector work. They reflect a combination of leadership and systematic organisation, both relevant to coordinating people, resources and organisational activities.</p></div></div><div class="philosophy"><p class="kicker">PERSONAL PHILOSOPHY</p><h3>Leading with purpose.<br><em>Organising with integrity.</em></h3><p>I believe that effective leadership begins with purpose, responsibility and a commitment to continuous improvement. My Enterprising and Conventional interests reflect my belief that meaningful organisational outcomes require both confident decision-making and systematic planning. I value leadership that encourages collaboration, promotes accountability and ensures that responsibilities are carried out effectively.</p><p>As an aspiring public management professional, I believe that public service is not merely about completing administrative tasks, but also about contributing positively to society. I strive to become an individual who can lead with integrity, adapt to changing circumstances and make responsible decisions while maintaining a strong commitment to professional growth and community contribution.</p></div></section>
+    <section class="section education" id="education"><div class="container"><div class="section-head"><div class="eyebrow">02 / Education</div><h2>Academic Background</h2><p>My academic foundation is centred on public management and the study of governance, administration and public service.</p></div>
+      <div class="education-card"><div><h3>Universiti Utara Malaysia (UUM)</h3><p>Bachelor of Public Management with Honours</p></div><div class="cgpa"><strong>3.79</strong><span>Current CGPA</span></div></div>
+    </div></section>
 
-    <section class="section career-section" id="career"><div class="section-heading"><p class="eyebrow dark">04 / CAREER DIRECTION</p><h2>A direction shaped<br>by <em>service and leadership.</em></h2></div><div class="career-grid"><div class="career-main"><p class="kicker">PRIMARY CAREER ASPIRATION</p><h3>Administrative Officer</h3><p class="lead">My chosen career direction is to pursue an administrative role in the public sector.</p><p>I am interested in coordinating people and resources, managing organisational operations and contributing to administrative decision-making. I aspire to support organisational effectiveness while taking on greater responsibilities.</p><div class="career-alt"><span>ALTERNATIVE CAREER</span><b>Human Resource Officer</b><p>Interested in workplace coordination, staff development and people management.</p></div></div><div class="career-side"><img src="assets/teamwork.webp" alt="Collaborative professional discussion"><div class="skills-note"><h3>Career alignment</h3><p>My interests in leadership and structured organisation connect with my strengths in planning, responsibility, adaptability and problem-solving.</p></div></div></div><div class="roadmap"><h3>Career development priorities</h3><div class="roadmap-grid"><div><span>01</span><b>Academic excellence</b><p>Complete my degree and continue strengthening academic performance.</p></div><div><span>02</span><b>Communication</b><p>Improve communication and interpersonal skills through programmes and forums.</p></div><div><span>03</span><b>Skills development</b><p>Develop administrative knowledge, digital skills and decision-making.</p></div><div><span>04</span><b>Networking</b><p>Build meaningful professional connections and maintain positive relationships.</p></div></div></div></section>
+    <section class="section" id="riasec"><div class="container"><div class="section-head"><div class="eyebrow">03 / Career Personality</div><h2>Holland's RIASEC Framework</h2><p>The Holland framework helps connect personal interests with possible work environments and career directions.</p></div>
+      <div class="ria-grid"><div class="ria-feature"><div class="eyebrow">Interest Profile</div><div class="letters">E · C · S</div><h3>Enterprising · Conventional · Social</h3><p>This profile reflects an interest in taking initiative, organising work systematically and contributing through interaction and service.</p></div>
+        <div class="ria-list">
+          <div class="ria-row"><div class="ria-letter">E</div><div><h3>Enterprising</h3><p>Interested in leadership, organising programmes, taking initiative and working towards goals.</p></div></div>
+          <div class="ria-row"><div class="ria-letter">C</div><div><h3>Conventional</h3><p>Values structure, planning, coordination, accuracy and responsible administrative work.</p></div></div>
+          <div class="ria-row"><div class="ria-letter">S</div><div><h3>Social</h3><p>Enjoys community service, teamwork, communication and supporting the development of others.</p></div></div>
+        </div></div>
+    </div></section>
 
-    <section class="section skills-section" id="skills"><div class="section-heading"><p class="eyebrow">05 / CAPABILITIES</p><h2>Skills for meaningful<br><em>contribution.</em></h2></div><div class="skills-grid"><div class="skill-column"><h3>Core skills</h3><div class="skill-tags"><span>Leadership &amp; coordination</span><span>Programme organisation</span><span>Planning &amp; time management</span><span>Teamwork</span><span>Communication</span><span>Problem-solving</span><span>Adaptability</span><span>Responsibility</span><span>Interpersonal skills</span></div></div><div class="skill-column interest-column"><h3>Areas of interest</h3><ul class="interest-list"><li>Public administration</li><li>Public-sector management</li><li>Human resource management</li><li>Organisational development</li><li>Leadership and governance</li><li>Community engagement</li><li>Policy and administrative management</li></ul></div></div><div class="language-strip"><div><span class="kicker">LANGUAGES</span><h3>Malay <i>&amp;</i> English</h3></div><p>Language proficiency levels can be specified in the detailed resume when confirmed.</p></div></section>
+    <section class="section skills" id="skills"><div class="container"><div class="section-head"><div class="eyebrow">04 / Skills & Competencies</div><h2>Strengths I Bring</h2><p>Skills and interests developed through academic work, group assignments and involvement in university activities.</p></div>
+      <div class="skills-grid">
+        <div class="skill-card"><h3>Personal Strengths</h3><div class="tags"><span class="tag">Leadership</span><span class="tag">Teamwork</span><span class="tag">Time Management</span><span class="tag">Problem-Solving</span><span class="tag">Adaptability</span><span class="tag">Creativity</span></div></div>
+        <div class="skill-card"><h3>Areas of Interest</h3><div class="tags"><span class="tag">Public Administration</span><span class="tag">Government</span><span class="tag">Human Resource Management</span><span class="tag">Policy Analysis</span><span class="tag">Community Service</span><span class="tag">Entrepreneurship</span></div></div>
+        <div class="skill-card"><h3>Professional Values</h3><div class="tags"><span class="tag">Accountability</span><span class="tag">Professional Growth</span><span class="tag">Job Stability</span><span class="tag">Social Contribution</span><span class="tag">Collaboration</span></div></div>
+      </div>
+    </div></section>
 
-    <section class="section experience-section" id="experience"><div class="section-heading"><p class="eyebrow dark">06 / EXPERIENCES &amp; INVOLVEMENT</p><h2>Learning through<br><em>participation.</em></h2><p class="section-sub">Leadership, volunteering and professional development experiences that have supported my growth.</p></div><div class="experience-list">
-      <article class="experience-item"><div class="experience-index">01</div><div class="experience-text"><span class="role-label">VOLUNTEER</span><h3>Hari Keusahawanan · SK Bandar Baru Sintok</h3><p>Assisted with stall operations and helped manage the event sound system, supporting the smooth running of the school entrepreneurship event.</p></div><img src="assets/community-volunteer.webp" alt="Community volunteering with school pupils"></article>
-      <article class="experience-item"><div class="experience-index">02</div><div class="experience-text"><span class="role-label">COMMITTEE MEMBER (AJK)</span><h3>SOG Leadership SULAM: Exploring UUM Students’ Leadership Potential</h3><p>Served as a committee member for a student leadership and service-learning programme.</p></div><img src="assets/sog-sulam.webp" alt="SOG Leadership SULAM participants"></article>
-      <article class="experience-item"><div class="experience-index">03</div><div class="experience-text"><span class="role-label">FACILITATOR</span><h3>Program Sentuhan Selamat</h3><p>Participated as a facilitator, supporting programme activities and participant engagement.</p></div><img src="assets/community-volunteer.webp" alt="Community programme participants"></article>
-      <article class="experience-item"><div class="experience-index">04</div><div class="experience-text"><span class="role-label">PROGRAMME DIRECTOR</span><h3>Surviving the Transition: Managing Stress and Career Challenges</h3><p>Held the programme director role for a career management talk series focused on workplace stress and career challenges.</p></div><img src="assets/formal-team.webp" alt="Formal team photograph"></article>
-      <article class="experience-item"><div class="experience-index">05</div><div class="experience-text"><span class="role-label">HEAD OF PROMOTION</span><h3>Program Bijak Bertindak, Berani Bersuara</h3><p>Served as Head of Promotion for the programme.</p></div><img src="assets/speaking.webp" alt="Mahirah speaking at a microphone"></article>
-      <article class="experience-item"><div class="experience-index">06</div><div class="experience-text"><span class="role-label">PROFESSIONAL ENGAGEMENT</span><h3>Engagement with Jabatan Pendidikan Negeri</h3><p>Participated in a professional engagement visit with a group of university students.</p></div><img src="assets/jpn-engagement.webp" alt="University group at Jabatan Pendidikan Negeri"></article>
-    </div>
-    <div class="participation-block"><div><p class="kicker">ADDITIONAL PROGRAMME PARTICIPATION</p><h3>Continuous learning beyond the classroom.</h3></div><ul><li>Mastering LinkedIn</li><li>Talk: “Move More, Stress Less”</li><li>Oh My Bajet</li><li>Program Memperkasa Usahawan: Let’s Strategize</li><li>INASIS Proton UUM Employee Connection on Campus: Dari Nota Buku ke Nota Bank</li></ul></div>
-    <div class="training-card"><div class="training-icon">✦</div><div><p class="kicker">EXTERNAL TRAINING</p><h3>Women’s Clothing Making Course</h3><p>Skills training at Kolej RISDA, Pasir Puteh, Kelantan.</p><span>13 June 2022 – 12 September 2022</span></div></div>
-    <div class="gallery-row"><img src="assets/formal-team.webp" alt="Formal group photograph"><img src="assets/jpn-engagement.webp" alt="Professional engagement"><img src="assets/speaking.webp" alt="Public speaking experience"></div>
-    </section>
+    <section class="section" id="journey"><div class="container"><div class="section-head"><div class="eyebrow">05 / Leadership & Experiences</div><h2>Professional Journey</h2><p>A visual record of selected university, teamwork, institutional and communication experiences.</p></div>
+      <div class="journey-grid">
+        <article class="journey-card"><img src="images/leadership.webp" alt="University leadership programme group photograph" class="zoomable"><div class="journey-body"><div class="category">Leadership & University Involvement</div><h3>Leadership Programme</h3><p>Participation in a university leadership programme, reflecting the importance of collaboration, shared responsibility and student engagement.</p><div class="skill-note">Skills highlighted: Teamwork · Leadership · Adaptability</div></div></article>
+        <article class="journey-card"><img src="images/institutional-visit.webp" alt="Group photograph during an institutional visit" class="zoomable"><div class="journey-body"><div class="category">Institutional Exposure</div><h3>Government Institution Visit</h3><p>An opportunity to gain exposure to a government institution and observe the professional environment in the public sector.</p><div class="skill-note">Skills highlighted: Observation · Professional Communication</div></div></article>
+        <article class="journey-card"><img src="images/teamwork.webp" alt="Professional teamwork and document discussion" class="zoomable"><div class="journey-body"><div class="category">Collaboration</div><h3>Teamwork & Discussion</h3><p>Collaborative discussion and document review demonstrate the value of communication, coordination and shared problem-solving.</p><div class="skill-note">Skills highlighted: Teamwork · Communication · Problem-Solving</div></div></article>
+        <article class="journey-card"><img src="images/public-speaking.webp" alt="Mahirah speaking at a microphone" class="zoomable"><div class="journey-body"><div class="category">Communication</div><h3>Public Speaking</h3><p>A public speaking moment that represents confidence in presenting ideas and communicating with an audience.</p><div class="skill-note">Skills highlighted: Public Speaking · Communication · Confidence</div></div></article>
+      </div>
+    </div></section>
 
-    <section class="section resume-section" id="resume"><div class="section-heading"><p class="eyebrow">07 / PROFESSIONAL RESUME</p><h2>A concise view of<br><em>my professional profile.</em></h2><p class="section-sub">A print-ready resume containing my education, skills, involvement and contact details.</p></div><div class="resume-paper" id="resume-paper"><div class="resume-top"><div><p class="resume-overline">CURRICULUM VITAE</p><h2>Nur Atiqah Mahirah<br>binti Mahasan</h2><p class="resume-title">Public Management Undergraduate</p></div><img class="passport" src="assets/passport.webp" alt="Passport photograph of Nur Atiqah Mahirah"></div><div class="resume-contact"><span>0133975278</span><span>atiqahmahirah672@gmail.com</span><span>Pasir Puteh, Kelantan, Malaysia</span><a href="https://www.linkedin.com/in/atiqah-mahirah-52a904330/" target="_blank" rel="noreferrer">LinkedIn Profile</a></div><div class="resume-columns"><div><section class="resume-part"><h3>PROFESSIONAL PROFILE</h3><p>A motivated Public Management undergraduate at Universiti Utara Malaysia with a strong interest in public administration, organisational management and leadership. Demonstrates involvement in programme coordination, volunteering and student leadership. Possesses strengths in organisation, teamwork, adaptability and problem-solving, with a commitment to professional development and effective public service delivery.</p></section><section class="resume-part"><h3>EDUCATION</h3><b>Bachelor of Public Management with Honours</b><p>Universiti Utara Malaysia · School of Government</p><p><b>Current CGPA: 3.60</b></p><div class="semester-line">Semester 1: 3.57 · Semester 2: 3.47<br>Semester 3: 3.79 · Semester 4: 3.54</div></section><section class="resume-part"><h3>CORE SKILLS</h3><p>Leadership and coordination · Programme organisation · Planning and time management · Communication · Teamwork · Problem-solving · Adaptability · Responsibility</p></section><section class="resume-part"><h3>AREAS OF INTEREST</h3><p>Public administration · Public-sector management · Human resource management · Organisational development · Leadership and governance · Community engagement</p></section></div><div><section class="resume-part"><h3>RELEVANT EXPERIENCE</h3><div class="resume-entry"><b>Volunteer</b><p>Hari Keusahawanan, SK Bandar Baru Sintok · Assisted at a stall and helped manage the sound system.</p></div><div class="resume-entry"><b>Committee Member (AJK)</b><p>SOG Leadership SULAM: Exploring UUM Students’ Leadership Potential.</p></div><div class="resume-entry"><b>Facilitator</b><p>Program Sentuhan Selamat.</p></div><div class="resume-entry"><b>Programme Director</b><p>Surviving the Transition: Managing Stress and Career Challenges.</p></div><div class="resume-entry"><b>Head of Promotion</b><p>Program Bijak Bertindak, Berani Bersuara.</p></div><div class="resume-entry"><b>Participant</b><p>Mastering LinkedIn, Move More Stress Less, Oh My Bajet, Let’s Strategize and INASIS Proton Employee Connection on Campus.</p></div></section><section class="resume-part"><h3>LANGUAGES</h3><p>Malay · English</p></section><section class="resume-part"><h3>REFERENCES</h3><div class="resume-entry"><b>Assoc. Prof. Dr. Abd. Rahim bin Romle</b><p>+60 16-254 3345</p></div><div class="resume-entry"><b>Dr. Low Kah Choon</b><p>+60 12-394 278</p></div></section></div></div></div><div class="resume-actions"><button class="btn btn-gold" id="print-resume">Print / Save Resume as PDF ↓</button><span>Choose “Save as PDF” in your browser’s print dialog.</span></div></section>
+    <section class="section volunteer" id="volunteer"><div class="container"><div class="section-head"><div class="eyebrow">06 / Volunteer Involvement</div><h2>Community Engagement</h2><p>Contributing time and effort to activities that support learning, awareness and the wider community.</p></div>
+      <div class="volunteer-card"><div class="volunteer-mark">SKBB</div><div><div class="role">Programme Facilitator</div><h3>Sentuhan Selamat Programme</h3><p><strong>Sekolah Kebangsaan Bandar Baru Sintok</strong></p><p>Served as a programme facilitator responsible for handling and guiding participants throughout the programme. This experience provided an opportunity to develop communication, interpersonal, coordination and participant-management skills.</p></div></div>
+    </div></section>
 
-    <section class="section cv-section" id="cv"><div class="section-heading"><p class="eyebrow dark">08 / ACADEMIC CV</p><h2>Academic journey &amp;<br><em>professional development.</em></h2></div><div class="cv-grid"><article class="cv-card"><span class="cv-symbol">01</span><h3>Academic background</h3><p>Bachelor of Public Management with Honours, Universiti Utara Malaysia.</p><b>Current CGPA: 3.60</b></article><article class="cv-card"><span class="cv-symbol">02</span><h3>Leadership &amp; service</h3><p>Programme Director, Facilitator, Head of Promotion, Committee Member and Volunteer roles.</p><b>University and community involvement</b></article><article class="cv-card"><span class="cv-symbol">03</span><h3>Training &amp; development</h3><p>Women’s Clothing Making Course at Kolej RISDA, alongside participation in career and personal development programmes.</p><b>Continuous learning</b></article></div><div class="cv-note">This academic CV section can be expanded with verified academic awards, certificates, projects and research outputs when they are available.</div></section>
+    <section class="section career-plan"><div class="container"><div class="section-head"><div class="eyebrow">07 / Career Direction</div><h2>My Career Aspirations</h2><p>My career direction is guided by an interest in public administration, organisational coordination and service to society.</p></div>
+      <div class="plan-grid"><div class="plan-card"><h3>Primary Career Goal</h3><p><strong>Administrative Officer (Pegawai Tadbir Negeri)</strong></p><p>I aspire to contribute to public-sector administration through responsible coordination, effective service delivery and sound organisational practices.</p></div><div class="plan-card"><h3>Alternative Career Path</h3><p><strong>Administrative and Diplomatic Officer (PTD)</strong></p><p>This pathway aligns with my interest in governance, policy, administration and contributing to national development.</p></div><div class="plan-card"><h3>Development Priorities</h3><ul><li>Strengthen public-sector knowledge and administrative competencies.</li><li>Continue developing leadership and communication skills.</li><li>Gain relevant exposure through programmes and community involvement.</li></ul></div><div class="plan-card"><h3>Career Values</h3><ul><li>Professional growth and continuous learning.</li><li>Stability and responsibility in the workplace.</li><li>Meaningful contribution to society.</li></ul></div></div>
+    </div></section>
 
-    <section class="contact-section" id="contact"><div><p class="eyebrow">LET’S CONNECT</p><h2>Thank you for<br><em>visiting my portfolio.</em></h2><p>I welcome opportunities to learn, collaborate and contribute to meaningful initiatives.</p></div><div class="contact-links"><a href="mailto:atiqahmahirah672@gmail.com">atiqahmahirah672@gmail.com ↗</a><a href="https://www.linkedin.com/in/atiqah-mahirah-52a904330/" target="_blank" rel="noreferrer">Connect on LinkedIn ↗</a><span>Pasir Puteh, Kelantan, Malaysia</span></div></section>
+    <section class="section resume-section" id="resume"><div class="container"><div class="section-head"><div class="eyebrow">08 / Professional Resume</div><h2>Resume</h2><p>A concise overview of my education, strengths and relevant involvement.</p></div>
+      <div class="resume-paper" id="resumePaper">
+        <div class="resume-top"><div><div class="resume-title">Professional Resume</div><h2>Nur Atiqah Mahirah binti Mahasan</h2><p style="margin:7px 0;color:#98732e;font-weight:700">Public Management Undergraduate</p><div class="resume-contact">Universiti Utara Malaysia · Bachelor of Public Management with Honours</div><div class="resume-contact">Current CGPA: <strong>3.79</strong></div></div><img class="resume-photo" src="passport.webp" alt="Passport-style resume photograph of Nur Atiqah Mahirah binti Mahasan"></div>
+        <div class="resume-block"><h3>Professional Profile</h3><p>Public Management undergraduate with interests in public administration, leadership, programme coordination and community engagement. Brings strengths in teamwork, time management, problem-solving, adaptability and communication, with a career aspiration in public-sector administration.</p></div>
+        <div class="resume-block"><h3>Education</h3><p><strong>Bachelor of Public Management with Honours</strong> · Universiti Utara Malaysia</p><p>Current CGPA: 3.79</p></div>
+        <div class="resume-block"><h3>Relevant Experience</h3><p><strong>Programme Facilitator · Sentuhan Selamat Programme</strong></p><p>Sekolah Kebangsaan Bandar Baru Sintok</p><ul><li>Handled and guided participants throughout the programme.</li><li>Supported programme coordination and participant engagement.</li><li>Developed communication, interpersonal and participant-management skills.</li></ul></div>
+        <div class="resume-block"><h3>Leadership & Involvement</h3><ul><li>Participated in university leadership and student engagement activities.</li><li>Engaged in collaborative academic and programme-related work.</li><li>Gained exposure to public speaking and institutional environments.</li></ul></div>
+        <div class="resume-block"><h3>Core Skills</h3><p>Leadership · Teamwork · Time Management · Problem-Solving · Adaptability · Creativity · Communication · Programme Coordination</p></div>
+        <div class="resume-block"><h3>Career Objective</h3><p>To pursue a career in public-sector administration, with a particular interest in the Administrative Officer pathway and the Administrative and Diplomatic Officer (PTD) scheme.</p></div>
+      </div>
+      <div class="resume-actions"><button class="btn btn-gold" onclick="window.print()">Print / Save Resume as PDF</button></div>
+    </div></section>
+
+    <section class="section cv-section" id="cv"><div class="container"><div class="section-head"><div class="eyebrow">09 / Academic CV</div><h2>Academic Curriculum Vitae</h2><p>A broader academic profile highlighting educational background, interests, competencies and relevant involvement.</p></div>
+      <div class="cv-grid">
+        <div class="cv-card"><h3>Academic Profile</h3><p>Undergraduate student pursuing a Bachelor of Public Management with Honours at Universiti Utara Malaysia. Current CGPA: <strong>3.79</strong>.</p></div>
+        <div class="cv-card"><h3>Academic & Research Interests</h3><ul><li>Public administration and governance</li><li>Human resource management</li><li>Public policy and analysis</li><li>Organisational leadership</li><li>Community development</li></ul></div>
+        <div class="cv-card"><h3>Leadership & Engagement</h3><ul><li>University leadership programme participation</li><li>Collaborative academic and group activities</li><li>Public speaking and presentation involvement</li><li>Institutional exposure activity</li></ul></div>
+        <div class="cv-card"><h3>Community Involvement</h3><p><strong>Programme Facilitator, Sentuhan Selamat Programme</strong><br>Sekolah Kebangsaan Bandar Baru Sintok</p><p>Guided and handled participants throughout the programme, supporting engagement and coordination.</p></div>
+        <div class="cv-card"><h3>Personal Competencies</h3><ul><li>Leadership and teamwork</li><li>Time management and adaptability</li><li>Problem-solving and creativity</li><li>Communication and interpersonal skills</li></ul></div>
+        <div class="cv-card"><h3>Career Direction</h3><p>Administrative Officer (Pegawai Tadbir Negeri), with the Administrative and Diplomatic Officer (PTD) pathway as an alternative career interest.</p></div>
+      </div>
+    </div></section>
+
+    <section class="contact" id="contact"><div class="container"><div class="eyebrow">10 / Contact</div><h2>Thank you for visiting.</h2><p>This portfolio presents my academic background, career interests and selected experiences as I continue developing towards a career in public-sector administration.</p><div class="contact-note">LinkedIn: linkedin.com/in/atiqah-mahirah-52a904330/</div></div></section>
   </main>
-  <footer><a class="brand" href="#home">MAHIRAH<span>.</span></a><p>Personal Career Portfolio · Public Management · Universiti Utara Malaysia</p><a href="#home" class="back-top">Back to top ↑</a></footer>
-  <script src="script.js"></script>
+  <footer class="footer"><div class="container footer-inner"><span>© <span id="year"></span> Nur Atiqah Mahirah binti Mahasan</span><span>Personal & Professional Portfolio · Universiti Utara Malaysia</span></div></footer>
+
+  <div class="lightbox" id="lightbox" role="dialog" aria-modal="true" aria-label="Expanded portfolio image"><button id="closeLightbox" aria-label="Close image">×</button><img id="lightboxImage" src="" alt="Expanded portfolio photograph"></div>
+  <script>
+    const menuBtn=document.getElementById('menuBtn');const navLinks=document.getElementById('navLinks');
+    menuBtn.addEventListener('click',()=>navLinks.classList.toggle('show'));
+    navLinks.querySelectorAll('a').forEach(a=>a.addEventListener('click',()=>navLinks.classList.remove('show')));
+    document.getElementById('year').textContent=new Date().getFullYear();
+    const lightbox=document.getElementById('lightbox'),lightboxImage=document.getElementById('lightboxImage');
+    document.querySelectorAll('.zoomable').forEach(img=>img.addEventListener('click',()=>{lightboxImage.src=img.src;lightboxImage.alt=img.alt;lightbox.classList.add('open')}));
+    function closeLightbox(){lightbox.classList.remove('open');lightboxImage.src=''}
+    document.getElementById('closeLightbox').addEventListener('click',closeLightbox);
+    lightbox.addEventListener('click',e=>{if(e.target===lightbox)closeLightbox()});
+    document.addEventListener('keydown',e=>{if(e.key==='Escape')closeLightbox()});
+  </script>
 </body>
 </html>
