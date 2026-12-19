@@ -1,21 +1,14 @@
 # Mahirah Personal Career Portfolio
 
-A responsive static portfolio website built with HTML, CSS and JavaScript for GitHub Pages.
+Responsive portfolio website built with HTML, CSS and JavaScript.
 
-## Preview locally
+## Upload to GitHub
+1. Extract this ZIP.
+2. Open the extracted folder. You should see `index.html`, `style.css`, `script.js`, `README.md` and the `.webp` image files together.
+3. In your GitHub repository `mahirah.me`, upload **all these files and images** to the repository root. Do not upload the outer ZIP or an extra enclosing folder.
+4. If GitHub asks whether to replace files with the same names, choose **Replace**.
+5. Commit directly to `main`. GitHub Pages should remain set to `main` and `/ (root)`.
+6. After the Pages workflow succeeds, open `https://nuratiqahmahirah.github.io/mahirah.me/` and hard-refresh with `Ctrl + F5`.
 
-Open `index.html` in a browser. For best results, use a local static server or the VS Code Live Server extension.
-
-## Publish with GitHub Pages
-
-1. Create or open the repository `nuratiqahmahirah.github.io`.
-2. Upload the contents of this folder (the `index.html`, `style.css`, `script.js`, `README.md` and `assets` folder) to the repository root.
-3. In GitHub, open **Settings → Pages**.
-4. Select **Deploy from a branch**, choose `main` and `/ (root)`, then save.
-5. Wait for GitHub Pages to publish the site.
-
-## Notes
-
-- The Resume section has a **Print / Save Resume as PDF** button. In the browser print dialog, choose **Save as PDF**.
-- All photos used in this first draft are the images supplied in the conversation.
-- Update any text or image by editing `index.html` or replacing the corresponding file in `assets`.
+## Important
+All image references are relative to the repository root. Keep the `.webp` files beside `index.html`; do not move them into a separate folder unless you also update the paths.
